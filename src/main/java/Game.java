@@ -16,8 +16,15 @@ public class Game {
         System.out.print("Role: ");
         String role = scanner.nextLine();
 
-        System.out.println("Your name is " + name + " and your role is " + role + ".");
+// Make a new Player using the scanner input.
+        Player player = new Player(name, role);
+
+        System.out.println("Your name is " + player.name + " and your role is " + player.role + ".");
         
+        player.takeDamage(22); 
+        
+        // System.out.printlin("") DIALOUGE???
+
         // TODO Create character by collecting user input (name + role.
 
         // TODO Print character sheet.
